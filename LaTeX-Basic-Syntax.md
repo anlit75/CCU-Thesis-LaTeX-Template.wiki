@@ -1,5 +1,5 @@
 ## LaTeX基礎語法
-以下為LaTeX基礎語法，若需要更完整的教學，可參考 [Overleaf LaTeX Basics](https://www.overleaf.com/learn/latex/) 或在 `sections/*.tex` 中參考其中範例。
+以下為LaTeX基礎語法，若需要更完整的教學，可參考 [Overleaf LaTeX Basics](https://www.overleaf.com/learn/latex/) 或在 [sections/*.tex](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/tree/master/sections) 中參考其中範例。
 
 ### 標題
 ```latex
