@@ -39,6 +39,7 @@
 ```latex
 % 圖片標題在下方
 引用圖片 : \ref{figure:figname}
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.5\textwidth]{./path/to/figure}
@@ -51,6 +52,7 @@
 ```latex
 % 表格標題在上方
 引用表格 : \ref{table:tabname}
+
 \begin{table}[htbp]
     \centering
     \caption{表格標題}
@@ -64,11 +66,13 @@
     \end{tabular}
 \end{table}
 ```
+可使用 [LaTeX 表格生成器](https://tableconvert.com/zh-tw/latex-generator)來快速產生表格。
 
 ### 插入數學公式
 ```LaTeX
 % 公式標題在右方
 引用公式 : \ref{equation:eqname}
+
 \begin{equation}
     \label{equation:eqname}
     \begin{aligned}
@@ -81,6 +85,7 @@
 ```LaTeX
 % 演算法標題在上方
 引用演算法 : \ref{algorithm:algoname}
+
 \begin{algorithm}[htbp]
     \caption{演算法標題}
     \label{algorithm:algoname}
@@ -103,9 +108,7 @@
 \end{algorithm}
 ```
 
-### 引用
+### 論文引用
 ```LaTeX
 引用論文 : \cite{paper1}, \cite{paper2, paper3}
-引用圖片 : \ref{figure:figname}
-引用表格 : \ref{table:tabname}
 ```
