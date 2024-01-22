@@ -17,10 +17,6 @@
 若尚無口試審定書，請將`\renderverification`註解掉，並使用`\makeverification`產生空白的口試審定書，如下所示 :
 
 ```latex
-% 口試審定 Verification Letter
-% \makeverification會生成空白的審定書
-% 若有審定書pdf檔案，可用\renderverification{檔案路徑}渲染審定書
-% 
 \makeverification                                   % 口試委員審定書（Verification Letter）
 % \renderverification{frontpages/verification}      % 渲染口試委員審定書（Render Verification Letter）
 ```
