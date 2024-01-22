@@ -34,7 +34,7 @@
     openright,
     degree    = master,          % degree   = master  | doctor
     language  = chinese,         % language = chinese | english
-    fontset   = template,        % fontset  = default | template | overleaf
+    fontset   = template,        % fontset  = default | template
 ]{ccuthesis}
 ```
 
@@ -59,7 +59,7 @@
 \newcommand{\ccu@geometry@main}{top=2.54cm, bottom=2.54cm, left=3.17cm, right=3.17cm}
 \newcommand{\ccu@geometry@cover}{top=2.54cm, bottom=2.54cm, left=3.17cm, right=3.17cm}
 
-% 第928行 [設定行距]
+% 第917行 [設定行距]
 % Set line spacing
 %
 \setstretch{1.5}    % 1.5 倍行距
