@@ -46,7 +46,7 @@ Please modify the bibliography style in `main.tex`, as shown below. Default is t
 ```
 For more information on bibliography styles please see [BibTeX Style Examples](https://www.overleaf.com/learn/latex/Bibtex_bibliography_styles)。
 
-## Edit page setup
+## Editing page setup
 > Warning: Unless you have a certain level of experience with LaTeX, do not modify configurations other than those explained below. Otherwise, it may lead to formatting errors!
 
 The following are configurable settings. Please modify the layout configurations in `ccuthesis.cls` as needed, as shown below:
