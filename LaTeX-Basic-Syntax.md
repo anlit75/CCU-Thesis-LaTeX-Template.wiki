@@ -16,12 +16,12 @@ The following is basic LaTeX syntax. For more comprehensive tutorials, you can r
 \subsubsection*{無編號小小標題}  % 無編號小小標題
 ```
 
-### 字體 Changing text fonts
+### 字體 Fonts
 ```latex
-粗體   : \textbf{粗體字}
-斜體   : \textit{斜體字}
-粗斜體 : \textbf{\textit{粗斜體字}}
-底線   : \underline{底線字}
+粗體 Bold          : \textbf{粗體字}
+斜體 Italic        : \textit{斜體字}
+粗斜體 Bold Italic : \textbf{\textit{粗斜體字}}
+底線 Underline     : \underline{底線字}
 ```
 
 ### 列點項目 Lists
