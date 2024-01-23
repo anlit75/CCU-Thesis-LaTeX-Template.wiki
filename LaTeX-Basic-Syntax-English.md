@@ -1,4 +1,4 @@
-## LaTeX Basic Syntex
+## LaTeX Basic Syntax
 The following is basic LaTeX syntax. For more comprehensive tutorials, you can refer to [Overleaf LaTeX Basics](https://www.overleaf.com/learn/latex/) or check the examples in [sections/*.tex](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/tree/master/sections).
 
 ### Section Titles
