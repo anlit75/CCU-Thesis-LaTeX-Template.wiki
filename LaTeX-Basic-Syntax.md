@@ -1,30 +1,28 @@
-## LaTeX基礎語法 LaTeX Basic Syntex
+## LaTeX基礎語法
 以下為LaTeX基礎語法，若需要更完整的教學，可參考 [Overleaf LaTeX Basics](https://www.overleaf.com/learn/latex/) 或在 [sections/*.tex](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/tree/master/sections) 中參考其中範例。
 
-The following is basic LaTeX syntax. For more comprehensive tutorials, you can refer to [Overleaf LaTeX Basics](https://www.overleaf.com/learn/latex/) or check the examples in [sections/*.tex](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/tree/master/sections).
-
-### 標題 Section titles
+### 標題
 ```latex
-% 編號標題 Numbered titles
+% 編號標題
 \section{大標題}                 % 大標題
 \subsection{小標題}              % 小標題
 \subsubsection{小小標題}         % 小小標題
 
-% 無編號標題 Unnumbered titles
+% 無編號標題
 \section*{無編號大標題}          % 無編號大標題
 \subsection*{無編號小標題}       % 無編號小標題
 \subsubsection*{無編號小小標題}  % 無編號小小標題
 ```
 
-### 字體 Fonts
+### 字體
 ```latex
-粗體 Bold          : \textbf{粗體字}
-斜體 Italic        : \textit{斜體字}
-粗斜體 Bold Italic : \textbf{\textit{粗斜體字}}
-底線 Underline     : \underline{底線字}
+粗體   : \textbf{粗體字}
+斜體   : \textit{斜體字}
+粗斜體 : \textbf{\textit{粗斜體字}}
+底線   : \underline{底線字}
 ```
 
-### 列點項目 Lists
+### 列點項目
 ```latex
 \begin{itemize}   % unnumbered list
     \item 個別項目1
@@ -37,12 +35,10 @@ The following is basic LaTeX syntax. For more comprehensive tutorials, you can r
 \end{enumerate}
 ```
 
-### 插入圖片 Insert figure
+### 插入圖片
 ```latex
 % 圖片標題在下方
 引用圖片 : \ref{figure:figname}
-
-Reference a figure using : \ref{figure:figname}
 
 \begin{figure}[htbp]
     \centering
@@ -56,8 +52,6 @@ Reference a figure using : \ref{figure:figname}
 ```latex
 % 表格標題在上方
 引用表格 : \ref{table:tabname}
-
-Reference a table using : \ref{table:tabname}
 
 \begin{table}[htbp]
     \centering
@@ -74,14 +68,10 @@ Reference a table using : \ref{table:tabname}
 ```
 可使用 [LaTeX 表格生成器](https://tableconvert.com/zh-tw/latex-generator)來快速產生表格。
 
-You can also use the [LaTeX Table Generator](https://tableconvert.com/zh-tw/latex-generator) to quickly generate tables.
-
-### 插入數學公式 Insert equations
+### 插入數學公式
 ```LaTeX
 % 公式標題在右方
 引用公式 : \ref{equation:eqname}
-
-Reference an equation using : \ref{equation:eqname}
 
 \begin{equation}
     \label{equation:eqname}
@@ -91,12 +81,10 @@ Reference an equation using : \ref{equation:eqname}
 \end{equation}
 ```
 
-### 插入演算法 Insert algorithm
+### 插入演算法
 ```LaTeX
 % 演算法標題在上方
 引用演算法 : \ref{algorithm:algoname}
-
-Reference an algorithm using : \ref{algorithm:algoname}
 
 \begin{algorithm}[htbp]
     \caption{演算法標題}
@@ -120,7 +108,7 @@ Reference an algorithm using : \ref{algorithm:algoname}
 \end{algorithm}
 ```
 
-### 論文引用 Citing papers
+### 論文引用
 ```LaTeX
 引用論文 : \cite{paper1}, \cite{paper2, paper3}
 ```
