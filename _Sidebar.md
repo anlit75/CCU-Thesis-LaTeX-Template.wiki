@@ -1,4 +1,4 @@
 - [Home](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki)
-- [Editing Thesis Configurations](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/Information-Configs-Manual)
+- [Editing Thesis Configurations](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/Thesis-Configurations)
 - [User Guide](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/User-Guide)
 - [LaTeX Basic Syntax](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/LaTeX-Basic-Syntax)
