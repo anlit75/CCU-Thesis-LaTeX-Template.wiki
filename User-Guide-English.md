@@ -28,7 +28,7 @@ Please download the latest version of the watermark from [National Chung Cheng U
 ## Thesis main text
 Please write the various parts of the thesis in the different secions `.tex` documents as provided in the `frontpages、sections、backpages` folders.
 
-You can use `\clearpage` appropriately in the content to force a page break. For other LaTeX basic syntax, please refer to [LaTeX Basic Syntax](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/LaTeX-Basic-Syntax).
+You can use `\clearpage` appropriately in the content to force a page break. For other LaTeX basic syntax, please refer to [LaTeX Basic Syntax](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/wiki/LaTeX-Basic-Syntax-English).
 
 ## Bibliography
 Please use the BibTeX format for references, and place the reference file (`.bib`) in the `./backpages` folder, naming it `references.bib`. Alternatively, modify the filename in `\bibliography` as shown below:
