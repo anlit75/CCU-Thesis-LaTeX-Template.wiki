@@ -1,4 +1,4 @@
-# Editing Thesis Configurations
+# Thesis Configurations
 Please first refer to [README](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/blob/master/README_English.md) to setup the LaTeX environment, then follow the below steps to edit the thesis configurations:
 
 ## Editing personal particulars
