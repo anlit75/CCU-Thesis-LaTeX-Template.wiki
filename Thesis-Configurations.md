@@ -1,6 +1,6 @@
 # 模板資料設定
 
-請先參考[README 文件](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/)完成LaTeX環境建置，並依照下列步驟進行模板資料設定 :
+請先參考 [README 文件](https://github.com/anlit75/CCU-Thesis-LaTeX-Template/) 完成LaTeX環境建置，並依照下列步驟進行模板資料設定 :
 
 ## 修改個人資料
 請修改`ccusetup.tex`中的個人資料，包含姓名、系所、指導教授等資料，如下所示 :
